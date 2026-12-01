@@ -6,11 +6,6 @@
   },
   {
     "source": "Google AI",
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
-  },
-  {
-    "source": "Google AI",
     "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
     "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
   },
@@ -18,6 +13,11 @@
     "source": "Google AI",
     "title": "How Gemini is changing the game for Golden State's organization and fans.",
     "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+  },
+  {
+    "source": "Google AI",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
   },
   {
     "source": "Google AI",
@@ -41,62 +41,62 @@
   },
   {
     "source": "Google AI",
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/"
-  },
-  {
-    "source": "Google AI",
     "title": "Walter Isaacson on curiosity and creativity in the AI age.",
     "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/"
   },
   {
-    "source": "TechCrunch AI",
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    "source": "Google AI",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+    "title": "Meta’s Muse Charm is officially on sale",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+  },
+  {
+    "source": "TechCrunch AI",
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
   }
 ]
