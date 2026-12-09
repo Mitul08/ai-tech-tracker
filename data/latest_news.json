@@ -6,8 +6,8 @@
   },
   {
     "source": "Google AI",
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
   },
   {
     "source": "Google AI",
@@ -21,11 +21,6 @@
   },
   {
     "source": "Google AI",
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
-  },
-  {
-    "source": "Google AI",
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
   },
@@ -36,13 +31,13 @@
   },
   {
     "source": "Google AI",
-    "title": "The latest AI news we announced in November 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
   },
   {
     "source": "Google AI",
-    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/"
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
   },
   {
     "source": "Google AI",
@@ -50,53 +45,58 @@
     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
   },
   {
-    "source": "TechCrunch AI",
-    "title": "Cohere updates its open source transcription model, launches a nano version",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    "source": "Google AI",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+  },
+  {
+    "source": "TechCrunch AI",
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
   }
 ]
