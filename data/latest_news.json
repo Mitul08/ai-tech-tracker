@@ -1,18 +1,23 @@
 [
   {
     "source": "Google AI",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
   },
   {
     "source": "Google AI",
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
   },
   {
     "source": "Google AI",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+    "source": "Google AI",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
   },
   {
     "source": "Google AI",
@@ -36,11 +41,6 @@
   },
   {
     "source": "Google AI",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-  },
-  {
-    "source": "Google AI",
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
   },
@@ -51,52 +51,52 @@
   },
   {
     "source": "TechCrunch AI",
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Claude users’ biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Google may have paused its work with data-labeling startup Mercor",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "There’s more to the AI viking slop that’s circulating on the internet",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   }
 ]
