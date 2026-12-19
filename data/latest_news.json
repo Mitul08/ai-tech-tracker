@@ -16,6 +16,11 @@
   },
   {
     "source": "Google AI",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  },
+  {
+    "source": "Google AI",
     "title": "How Gemini 4 is helping scientists accelerate their research",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
   },
@@ -36,11 +41,6 @@
   },
   {
     "source": "Google AI",
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
-  },
-  {
-    "source": "Google AI",
     "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
   },
@@ -51,6 +51,16 @@
   },
   {
     "source": "TechCrunch AI",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  },
+  {
+    "source": "TechCrunch AI",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  },
+  {
+    "source": "TechCrunch AI",
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
   },
@@ -58,11 +68,6 @@
     "source": "TechCrunch AI",
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-  },
-  {
-    "source": "TechCrunch AI",
-    "title": "Lovable now lets you vibe-code native iOS and Android apps",
-    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
   },
   {
     "source": "TechCrunch AI",
@@ -81,22 +86,17 @@
   },
   {
     "source": "TechCrunch AI",
-    "title": "Meta’s Muse wants to be the voice of your app",
-    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-  },
-  {
-    "source": "TechCrunch AI",
-    "title": "Small pipes could be a big business—if Autofac can automate it",
-    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
-  },
-  {
-    "source": "TechCrunch AI",
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  },
+  {
+    "source": "TechCrunch AI",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
   }
 ]
