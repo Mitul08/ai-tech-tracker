@@ -6,6 +6,11 @@
   },
   {
     "source": "Google AI",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+  },
+  {
+    "source": "Google AI",
     "title": "70 of our most helpful tips and prompts of 2026",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
   },
@@ -26,18 +31,13 @@
   },
   {
     "source": "Google AI",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-  },
-  {
-    "source": "Google AI",
-    "title": "How scientists really use AI, according to new data",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-  },
-  {
-    "source": "Google AI",
     "title": "Introducing EmbeddingGemma for Biomedicine",
     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
+  {
+    "source": "Google AI",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
   },
   {
     "source": "Google AI",
@@ -51,18 +51,13 @@
   },
   {
     "source": "TechCrunch AI",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
   },
   {
     "source": "TechCrunch AI",
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-  },
-  {
-    "source": "TechCrunch AI",
-    "title": "Asia-Pacific ends 2026 on high cyber alert",
-    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
   },
   {
     "source": "TechCrunch AI",
@@ -76,18 +71,13 @@
   },
   {
     "source": "TechCrunch AI",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
   },
   {
     "source": "TechCrunch AI",
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-  },
-  {
-    "source": "TechCrunch AI",
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
   },
   {
     "source": "TechCrunch AI",
@@ -96,7 +86,17 @@
   },
   {
     "source": "TechCrunch AI",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  {
+    "source": "TechCrunch AI",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+  },
+  {
+    "source": "TechCrunch AI",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
   }
 ]
